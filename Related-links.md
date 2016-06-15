@@ -1,0 +1,2 @@
+- [Introduction of AppDevKit] (http://www.slideshare.net/anistarsung/appdevkit-for-ios-development)
+- [API Reference Documents](https://yahoo.github.io/AppDevKit/)
